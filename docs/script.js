@@ -286,17 +286,20 @@ function checkAnswer() {
         const number = index + 1;
         const label = document.createElement("p");
 
-        let message = `${number}. ${choice}`;
+        label.textContent = `${number}. ${choice}`;
 
         if (selectedAnswers.includes(number)) {
-            message += " 【あなたの回答】";
+            const mark = document.createElement("span");
+            mark.textContent = " 【あなたの回答】";
+            mark.classList.add("your-answer");
+
+            label.appendChild(mark);
         }
 
         //if (correctAnswers.includes(number)) {
         //    message += " 【正解】";
         //}
 
-        label.textContent = message;
         resultChoiceList.appendChild(label);
     });
 

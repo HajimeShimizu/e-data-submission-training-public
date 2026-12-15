@@ -271,6 +271,12 @@ button:disabled {
     font-size: 22px;
 }
 
+/* 自分の回答 */
+.your-answer {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
 /* 正解 */
 #answer-result.correct {
     background-color: #e8f5e9;
