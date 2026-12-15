@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     try {
         // JSONファイルを読み込む
-        const response = await fetch("../data/QuizData.json");
+        const response = await fetch("data/QuizData.json");
 
         if (!response.ok) {
             throw new Error("JSONファイルを読み込めませんでした。");
