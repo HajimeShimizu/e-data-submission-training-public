@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>電子データ提出要件 クイズ</title>
+</head>
+
+<body>
+
+    <!-- 初期画面 -->
+    <section id="start-screen">
+        <h1>電子データ提出要件 クイズ</h1>
+        <h3>(2026年12月作成)</h3>
+        <p id="load-status">問題データを読み込んでいます...</p>
+
+        <h2>カテゴリを選択してください</h2>
+        <div id="category-list">
+            <!-- JavaScriptでカテゴリ選択肢を追加 -->
+        </div>
+
+        <h2>問題数を選択してください</h2>
+        <div id="question-count-list">
+            <!-- JavaScriptで問題数の選択肢を追加 -->
+        </div>
+
+        <button id="start-button" disabled>スタート</button>
+    </section>
+
+
+    <!-- 問題画面 -->
+    <section id="question-screen" hidden>
+        <h2>
+            問題
+            <span id="question-progress"></span>
+        </h2>
+        <p id="question-text"></p>
+
+        <div id="choice-list">
+            <!-- JavaScriptで選択肢を追加 -->
+        </div>
+
+        <div id="question-buttons">
+            <div class="left-buttons">
+                <button id="answer-button">採点</button>
+                <button id="skip-button">スキップ</button>
+            </div>
+        <button id="end-button-question">終了</button>
+        </div>
+        
+        <div id="question-character">
+            <!-- 四国めたんの画像を配置予定 -->
+        </div>
+    </section>
+
+
+    <!-- 採点画面 -->
+    <section id="result-screen" hidden>
+        <h3>問題</h3>
+        <p id="result-question-text"></p>
+
+        <h3>選択肢</h3>
+        <div id="result-choice-list"></div>
+
+        <h2 id="answer-result"></h2>
+
+        <h3>正解番号：<span id="correct-answer-text"></span></h3>
+        
+        <div id="explanation">
+            <h3>解説</h3>
+            <p id="explanation-text"></p>
+        </div>
+
+        <div id="source">
+            <h3>出典</h3>
+            <p id="source-text"></p>
+        </div>
+
+        <div id="result-buttons">
+            <button id="next-button">次へ</button>
+            <button id="end-button-result">終了</button>
+        </div>
+
+        <div id="result-character">
+            <!-- 四国めたんの画像を配置予定 -->
+        </div>
+    </section>
+
+
+    <!-- まとめ画面 -->
+    <section id="summary-screen" hidden>
+        <h2>今回の結果</h2>
+
+        <p>正解数：<span id="correct-count">0</span></p>
+        <p>誤答数：<span id="wrong-count">0</span></p>
+        <p>スキップ数：<span id="skip-count">0</span></p>
+
+        <p id="summary-message"></p>
+
+        <button id="return-button">最初の画面へ戻る</button>
+    </section>
+    
+<script src="script.js"></script>
+</body>
+</html>
