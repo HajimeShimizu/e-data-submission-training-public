@@ -83,6 +83,14 @@ button:disabled {
     border-bottom: 2px solid #e5edf5;
 }
 
+/* 作成時期 */
+#creation-date {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
 /* 読み込み状況 */
 #load-status {
     color: #6b7280;
